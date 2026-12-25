@@ -1,0 +1,13 @@
+{
+  "app": "Walkup",
+  "voice": { "id": "af_heart", "speed": 1.0 },
+  "loudness": { "integrated": -14 },
+  "vo": [
+    { "id": "hook", "text": "Your first lecture is at nine." },
+    { "id": "walk", "text": "Walkup sorts every room by the walk." },
+    { "id": "ring", "text": "This one is six minutes away." },
+    { "id": "tour", "text": "Pick a time, tap, and the tour is booked." },
+    { "id": "desk", "text": "The landlord sees it the same second." },
+    { "id": "end", "text": "Walkup. Sleep a little longer." }
+  ]
+}

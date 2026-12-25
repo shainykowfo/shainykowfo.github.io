@@ -1,0 +1,332 @@
+{
+ "week": "2027-W02",
+ "brand": "Quarter Turn",
+ "contrast": [
+  {
+   "text": "paper",
+   "on": "ink",
+   "ratio": 16.1,
+   "pass": true
+  },
+  {
+   "text": "ink",
+   "on": "yellow",
+   "ratio": 11,
+   "pass": true
+  },
+  {
+   "text": "yellow",
+   "on": "ink",
+   "ratio": 11,
+   "pass": true
+  },
+  {
+   "text": "ink",
+   "on": "paper",
+   "ratio": 16.1,
+   "pass": true
+  },
+  {
+   "text": "red",
+   "on": "ink",
+   "ratio": 4.2,
+   "pass": true
+  },
+  {
+   "text": "paper",
+   "on": "red",
+   "ratio": 3.9,
+   "pass": true
+  }
+ ],
+ "pieces": [
+  {
+   "id": "p1-not-bent-9x16",
+   "title": "Not bent. Out of tune.",
+   "format": "9x16",
+   "pass": true,
+   "checks": [
+    {
+     "name": "file",
+     "pass": true,
+     "detail": "1080x1920, h264, 30 fps, 17.4 s, 8.2 MB"
+    },
+    {
+     "name": "loudness",
+     "pass": true,
+     "detail": "-14.3 LUFS, true peak -1.3 dB (target -14 ±1, max -1)"
+    },
+    {
+     "name": "safe area",
+     "pass": true,
+     "detail": "330 text boxes measured, all inside (margins: 12% top, 10% right, 20% bottom, 7% left)"
+    },
+    {
+     "name": "text size",
+     "pass": true,
+     "detail": "smallest text 30 px, minimum 30"
+    },
+    {
+     "name": "brand fonts",
+     "pass": true,
+     "detail": "Archivo, Unbounded"
+    },
+    {
+     "name": "AI label",
+     "pass": true,
+     "detail": "on screen in 90 of 90 sampled frames before the end card"
+    },
+    {
+     "name": "captions",
+     "pass": true,
+     "detail": "shown in 71 of 71 sampled spoken frames, 100% word match on the worst line, 21 characters/s at most"
+    },
+    {
+     "name": "facts",
+     "pass": true,
+     "detail": "4 claims, each with a source"
+    }
+   ]
+  },
+  {
+   "id": "p1-not-bent-16x9",
+   "title": "Not bent. Out of tune.",
+   "format": "16x9",
+   "pass": true,
+   "checks": [
+    {
+     "name": "file",
+     "pass": true,
+     "detail": "1920x1080, h264, 30 fps, 17.4 s, 8.3 MB"
+    },
+    {
+     "name": "loudness",
+     "pass": true,
+     "detail": "-14.3 LUFS, true peak -1.3 dB (target -14 ±1, max -1)"
+    },
+    {
+     "name": "safe area",
+     "pass": true,
+     "detail": "330 text boxes measured, all inside (title-safe)"
+    },
+    {
+     "name": "text size",
+     "pass": true,
+     "detail": "smallest text 30 px, minimum 30"
+    },
+    {
+     "name": "brand fonts",
+     "pass": true,
+     "detail": "Archivo, Unbounded"
+    },
+    {
+     "name": "AI label",
+     "pass": true,
+     "detail": "on screen in 90 of 90 sampled frames before the end card"
+    },
+    {
+     "name": "captions",
+     "pass": true,
+     "detail": "shown in 71 of 71 sampled spoken frames, 100% word match on the worst line, 21 characters/s at most"
+    },
+    {
+     "name": "facts",
+     "pass": true,
+     "detail": "4 claims, each with a source"
+    }
+   ]
+  },
+  {
+   "id": "p2-which-one-9x16",
+   "title": "One spoke is slack. Which one?",
+   "format": "9x16",
+   "pass": true,
+   "checks": [
+    {
+     "name": "file",
+     "pass": true,
+     "detail": "1080x1920, h264, 30 fps, 17.0 s, 3.1 MB"
+    },
+    {
+     "name": "loudness",
+     "pass": true,
+     "detail": "-13.9 LUFS, true peak -2.5 dB (target -14 ±1, max -1)"
+    },
+    {
+     "name": "safe area",
+     "pass": true,
+     "detail": "784 text boxes measured, all inside (margins: 12% top, 10% right, 20% bottom, 7% left)"
+    },
+    {
+     "name": "text size",
+     "pass": true,
+     "detail": "smallest text 30 px, minimum 30"
+    },
+    {
+     "name": "brand fonts",
+     "pass": true,
+     "detail": "Archivo, Unbounded"
+    },
+    {
+     "name": "AI label",
+     "pass": true,
+     "detail": "on screen in 93 of 93 sampled frames before the end card"
+    },
+    {
+     "name": "captions",
+     "pass": true,
+     "detail": "no speech; the question and answer are on screen"
+    },
+    {
+     "name": "facts",
+     "pass": true,
+     "detail": "1 claim, with a source"
+    }
+   ]
+  },
+  {
+   "id": "p2-which-one-16x9",
+   "title": "One spoke is slack. Which one?",
+   "format": "16x9",
+   "pass": true,
+   "checks": [
+    {
+     "name": "file",
+     "pass": true,
+     "detail": "1920x1080, h264, 30 fps, 17.0 s, 3.4 MB"
+    },
+    {
+     "name": "loudness",
+     "pass": true,
+     "detail": "-13.9 LUFS, true peak -2.5 dB (target -14 ±1, max -1)"
+    },
+    {
+     "name": "safe area",
+     "pass": true,
+     "detail": "784 text boxes measured, all inside (title-safe)"
+    },
+    {
+     "name": "text size",
+     "pass": true,
+     "detail": "smallest text 30 px, minimum 30"
+    },
+    {
+     "name": "brand fonts",
+     "pass": true,
+     "detail": "Archivo, Unbounded"
+    },
+    {
+     "name": "AI label",
+     "pass": true,
+     "detail": "on screen in 93 of 93 sampled frames before the end card"
+    },
+    {
+     "name": "captions",
+     "pass": true,
+     "detail": "no speech; the question and answer are on screen"
+    },
+    {
+     "name": "facts",
+     "pass": true,
+     "detail": "1 claim, with a source"
+    }
+   ]
+  },
+  {
+   "id": "p3-truing-day-9x16",
+   "title": "Truing day is Wednesday",
+   "format": "9x16",
+   "pass": true,
+   "checks": [
+    {
+     "name": "file",
+     "pass": true,
+     "detail": "1080x1920, h264, 30 fps, 10.3 s, 8.0 MB"
+    },
+    {
+     "name": "loudness",
+     "pass": true,
+     "detail": "-14.3 LUFS, true peak -1.5 dB (target -14 ±1, max -1)"
+    },
+    {
+     "name": "safe area",
+     "pass": true,
+     "detail": "268 text boxes measured, all inside (margins: 12% top, 10% right, 20% bottom, 7% left)"
+    },
+    {
+     "name": "text size",
+     "pass": true,
+     "detail": "smallest text 30 px, minimum 30"
+    },
+    {
+     "name": "brand fonts",
+     "pass": true,
+     "detail": "Archivo, Unbounded"
+    },
+    {
+     "name": "AI label",
+     "pass": true,
+     "detail": "on screen in 42 of 42 sampled frames before the end card"
+    },
+    {
+     "name": "captions",
+     "pass": true,
+     "detail": "shown in 26 of 26 sampled spoken frames, 100% word match on the worst line, 22 characters/s at most"
+    },
+    {
+     "name": "facts",
+     "pass": true,
+     "detail": "1 claim, with a source"
+    }
+   ]
+  },
+  {
+   "id": "p3-truing-day-16x9",
+   "title": "Truing day is Wednesday",
+   "format": "16x9",
+   "pass": true,
+   "checks": [
+    {
+     "name": "file",
+     "pass": true,
+     "detail": "1920x1080, h264, 30 fps, 10.3 s, 7.9 MB"
+    },
+    {
+     "name": "loudness",
+     "pass": true,
+     "detail": "-14.3 LUFS, true peak -1.5 dB (target -14 ±1, max -1)"
+    },
+    {
+     "name": "safe area",
+     "pass": true,
+     "detail": "268 text boxes measured, all inside (title-safe)"
+    },
+    {
+     "name": "text size",
+     "pass": true,
+     "detail": "smallest text 30 px, minimum 30"
+    },
+    {
+     "name": "brand fonts",
+     "pass": true,
+     "detail": "Archivo, Unbounded"
+    },
+    {
+     "name": "AI label",
+     "pass": true,
+     "detail": "on screen in 42 of 42 sampled frames before the end card"
+    },
+    {
+     "name": "captions",
+     "pass": true,
+     "detail": "shown in 26 of 26 sampled spoken frames, 100% word match on the worst line, 22 characters/s at most"
+    },
+    {
+     "name": "facts",
+     "pass": true,
+     "detail": "1 claim, with a source"
+    }
+   ]
+  }
+ ]
+}

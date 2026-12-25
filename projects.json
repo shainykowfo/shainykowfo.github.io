@@ -1,0 +1,50 @@
+{
+  "site": "https://shainykowfo.github.io/",
+  "repo": "https://github.com/shainykowfo/shainykowfo.github.io",
+  "works": [
+    {
+      "slug": "hora",
+      "name": "HORA",
+      "kind": "Website",
+      "size": "wide",
+      "line": "A residential tower you can take apart. Pick a floor, it slides out, the roof lifts off, and you fly into the rooms.",
+      "made": "Canvas, GSAP, Higgsfield",
+      "alt": "A slender tower at dusk on an island in the harbour"
+    },
+    {
+      "slug": "felsenhaus",
+      "name": "Felsenhaus",
+      "kind": "Website and admin panel",
+      "size": "half",
+      "line": "A booking site for a private spa. Lift the roof off the house, choose your rooms, book by calendar or chat.",
+      "made": "Three.js, Blender, GSAP",
+      "alt": "A lit house beside a pool at night"
+    },
+    {
+      "slug": "screen-to-ad",
+      "name": "Screen to ad",
+      "kind": "Video",
+      "size": "half",
+      "line": "Two screen recordings go in, a 15-second app ad comes out, in both formats.",
+      "made": "Remotion, Three.js",
+      "code": "screen-to-ad/source",
+      "alt": "A phone and a tablet standing in a small 3D city"
+    },
+    {
+      "slug": "one-idea-six-cuts",
+      "name": "One idea, six cuts",
+      "kind": "Video",
+      "size": "wide",
+      "line": "One idea becomes three short videos, each in 9:16 and 16:9, from one brand file and one calendar.",
+      "made": "Remotion, Three.js",
+      "code": "one-idea-six-cuts/source",
+      "alt": "A bicycle wheel with one spoke bent in red"
+    }
+  ],
+  "apps": [
+    { "repo": "voxly", "name": "Voxly", "line": "Types what you say, in any app." },
+    { "repo": "agentic-os", "name": "Agentic OS", "line": "Your notes as a universe you can fly through." },
+    { "repo": "channelscribe", "name": "ChannelScribe", "line": "Turns YouTube channels and recordings into searchable text." },
+    { "repo": "trading-workspace", "name": "Trading Workspace", "line": "A trading journal that counts in R." }
+  ]
+}

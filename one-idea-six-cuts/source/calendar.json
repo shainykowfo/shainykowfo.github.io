@@ -1,0 +1,45 @@
+{
+  "week": "2027-W02",
+  "masterIdea": "A bicycle wheel is a tuned instrument. Most wobbles are a slack spoke, not a bent rim.",
+  "formats": ["9x16", "16x9"],
+  "pieces": [
+    {
+      "id": "p1-not-bent", "template": "explainer", "title": "Not bent. Out of tune.",
+      "made": "code + AI voice", "filmed": false,
+      "vo": [
+        { "id": "hook", "text": "Your wheel probably isn't bent." },
+        { "id": "tune", "text": "It's out of tune." },
+        { "id": "string", "text": "Every spoke is a string, pulling the rim to one side." },
+        { "id": "slack", "text": "One goes slack, and the rim drifts." },
+        { "id": "turn", "text": "The fix is a quarter turn at a time," },
+        { "id": "mm", "text": "until the wobble is under half a millimeter." },
+        { "id": "paper", "text": "That's five sheets of paper." }
+      ],
+      "facts": [
+        { "claim": "Tightening a spoke pulls the rim toward its side", "source": "https://www.parktool.com/en-us/blog/repair-help/wheel-and-rim-truing" },
+        { "claim": "A quarter turn at a time is the general guideline", "source": "https://www.parktool.com/en-us/blog/repair-help/wheel-and-rim-truing" },
+        { "claim": "0.5 mm or less of side-to-side movement, about five sheets of paper", "source": "https://www.parktool.com/en-us/blog/repair-help/wheel-and-rim-truing" },
+        { "claim": "Low tension lets a wheel go out of true", "source": "https://www.parktool.com/en-us/blog/repair-help/wheel-tension-measurement" }
+      ]
+    },
+    {
+      "id": "p2-which-one", "template": "quiz", "title": "One spoke is slack. Which one?",
+      "made": "code", "filmed": false, "vo": [], "slack": 5,
+      "facts": [
+        { "claim": "Mechanics pluck spokes and compare pitch to judge tension by ear", "source": "https://www.sheldonbrown.com/wheelbuild.html" }
+      ]
+    },
+    {
+      "id": "p3-truing-day", "template": "offer", "title": "Truing day is Wednesday",
+      "made": "code (three.js) + AI voice", "filmed": false,
+      "vo": [
+        { "id": "day", "text": "Wednesday is truing day." },
+        { "id": "in", "text": "Drop your wheel off by ten." },
+        { "id": "out", "text": "Ride it home by five." },
+        { "id": "price", "text": "Thirty dollars a wheel." },
+        { "id": "end", "text": "Quarter Turn. We'll get it straight." }
+      ],
+      "facts": [ { "claim": "Price, day and hours", "source": "invented for a fictional brand" } ]
+    }
+  ]
+}

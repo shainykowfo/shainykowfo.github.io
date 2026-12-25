@@ -1,0 +1,9 @@
+id,file,what,source,licence,made with
+A01,src/parts/Wheel.tsx,2D wheel and spokes,drawn in code for this sample,own work (MIT),code
+A02,src/parts/Wheel3D.tsx,3D wheel and studio light,modelled in code for this sample,own work (MIT),code (three.js)
+A03,src/parts/ui.tsx,"logo, captions, end card",drawn in code for this sample,own work (MIT),code
+A04,public/audio/*.wav,"plucks, ticks, drums, music bed",synthesised by scripts/audio.py,own work (MIT),code
+A05,public/audio/p1-not-bent.wav,narration,Kokoro-82M voice af_heart,Apache-2.0 model,AI voice
+A06,public/audio/p3-truing-day.wav,narration,Kokoro-82M voice af_heart,Apache-2.0 model,AI voice
+A07,font Unbounded,display type,Google Fonts,SIL OFL 1.1,licensed font
+A08,font Archivo,captions and text,Google Fonts,SIL OFL 1.1,licensed font

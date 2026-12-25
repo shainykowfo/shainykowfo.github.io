@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Screen to ad</title>
+<meta name="description" content="A 15-second app ad built around two screen recordings. The product interface is never redrawn."><meta property="og:image" content="https://shainykowfo.github.io/screen-to-ad/video/ad-16x9.jpg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0D2240;--sky:#C2DEF0;--dawn:#FBE3C8;--coral:#FF5533}*{box-sizing:border-box;margin:0}
+body{color:var(--ink);background:linear-gradient(#8FC3EC 0,var(--sky) 420px,var(--dawn) 980px);font:500 19px/1.5 Figtree,Arial,sans-serif}
+main{max-width:1240px;margin:auto;padding:56px 24px 88px}h1,h2{font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:800;letter-spacing:-.045em;line-height:1}
+h1{font-size:clamp(52px,9vw,124px)}h2{font-size:clamp(32px,4.6vw,56px);margin-top:88px}p{max-width:60ch;margin-top:18px}a{color:inherit;text-underline-offset:3px}
+video{display:block;width:100%;background:var(--ink)}.ads{display:grid;grid-template-columns:minmax(0,25.3fr) minmax(0,9fr);gap:18px;align-items:end;margin-top:40px}.w{aspect-ratio:16/9}.t{aspect-ratio:9/16}
+.recs{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,16fr);gap:18px;align-items:end;margin-top:28px;max-width:900px}.recs video{border-radius:10px}
+ol{margin-top:20px;padding-left:24px;max-width:60ch}li{margin-bottom:10px}
+@media(max-width:720px){main{padding-top:32px}.ads{grid-template-columns:1fr}.t{max-width:300px}h2{margin-top:64px}}
+</style></head><body><main><h1>Screen to ad.</h1>
+<p>A 15-second ad for a student housing app, built around two plain screen recordings. The phone, the city and the light are a 3D scene. The interface on the phone is the recording itself, never redrawn.</p>
+<div class="ads"><video class="w" controls playsinline preload="none" poster="video/ad-16x9.jpg" src="video/ad-16x9.mp4"></video><video class="t" controls playsinline preload="none" poster="video/ad-9x16.jpg" src="video/ad-9x16.mp4"></video></div>
+<p>Walkup is a fictional app made for this sample. The voice is AI. Claude Code, an AI agent, did the hands-on work: script, scene, sound and renders.</p>
+<h2>What goes in</h2><p>Two MP4 files: a phone recording and a dashboard recording. Swap them for yours and the ad plays your product.</p>
+<div class="recs"><video controls muted playsinline preload="metadata" style="aspect-ratio:780/1688" src="video/rec-phone.mp4"></video><video controls muted playsinline preload="metadata" style="aspect-ratio:1440/900" src="video/rec-desk.mp4"></video></div>
+<h2>What stays yours</h2><ol><li>Interface colours stay true. In the finished video they are within 2 of 255 steps of the recording.</li><li>Music and effects are generated in code, so there is no track to license.</li><li>Headlines, captions and camera moves follow the spoken words. A new line of script re-times the edit.</li></ol>
+<p>Source: <a href="https://github.com/shainykowfo/screen-to-ad">github.com/shainykowfo/screen-to-ad</a></p></main></body></html>

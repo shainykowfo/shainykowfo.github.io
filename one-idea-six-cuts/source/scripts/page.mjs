@@ -13,7 +13,7 @@ const piece = (p) => `<section id="${p.id}"><header><h2>${esc(p.title)}</h2><p>$
 <details><summary>Sources for the claims (${p.facts.length})</summary><ul>${p.facts.map((f) => `<li>${esc(f.claim)}. ${/^http/.test(f.source) ? `<a href="${f.source}">${new URL(f.source).hostname.replace("www.", "")}</a>` : esc(f.source[0].toUpperCase() + f.source.slice(1)) + "."}</li>`).join("")}</ul></details></section>`;
 const names = qa.pieces[0].checks.map((c) => c.name);
 const passed = qa.pieces.filter((p) => p.pass).length;
-writeFileSync(path.join(ROOT, "docs/index.html"), `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>One idea, six cuts</title>
+writeFileSync(path.join(ROOT, "docs/index.html"), `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>One idea, six cuts</title><link rel="icon" href="../home/icon.svg">
 <meta name="description" content="A small content pipeline: one idea, three short videos, two formats each, made in code and checked by tests."><meta property="og:image" content="https://shainykowfo.github.io/one-idea-six-cuts/video/p1-not-bent-16x9.jpg">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Unbounded:wght@900&display=swap" rel="stylesheet">
 <style>

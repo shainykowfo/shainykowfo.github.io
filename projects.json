@@ -16,6 +16,7 @@
       "name": "Felsenhaus",
       "kind": "Website and admin panel",
       "size": "half",
+      "ratio": "16 / 9",
       "line": "A booking site for a private spa. Lift the roof off the house, choose your rooms, book by calendar or chat.",
       "made": "Three.js, Blender, GSAP",
       "alt": "A lit house beside a pool at night"
@@ -25,6 +26,7 @@
       "name": "Screen to ad",
       "kind": "Video",
       "size": "half",
+      "ratio": "16 / 9",
       "line": "Two screen recordings go in, a 15-second app ad comes out, in both formats.",
       "made": "Remotion, Three.js",
       "code": "screen-to-ad/source",
@@ -35,6 +37,7 @@
       "name": "One idea, six cuts",
       "kind": "Video",
       "size": "wide",
+      "ratio": "16 / 9",
       "line": "One idea becomes three short videos, each in 9:16 and 16:9, from one brand file and one calendar.",
       "made": "Remotion, Three.js",
       "code": "one-idea-six-cuts/source",

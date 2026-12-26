@@ -1,0 +1,14 @@
+{
+  "id": "quarter-turn",
+  "name": "Quarter Turn",
+  "descriptor": "Wheel truing",
+  "fictional": true,
+  "colors": { "yellow": "#FFC21A", "ink": "#16181D", "red": "#E5391F", "tan": "#C99A5B", "steel": "#C9CED6", "paper": "#F4F4EE" },
+  "fonts": { "display": "Unbounded", "text": "Archivo" },
+  "voice": { "engine": "Kokoro-82M", "id": "af_heart", "speed": 1.04, "label": "AI voice" },
+  "loudness": { "integrated": -14, "tolerance": 1, "truePeakMax": -1 },
+  "safe": {
+    "9x16": { "top": 0.12, "right": 0.1, "bottom": 0.2, "left": 0.07, "why": "clears the TikTok, Reels and Shorts interface" },
+    "16x9": { "top": 0.05, "right": 0.05, "bottom": 0.05, "left": 0.05, "why": "title-safe" }
+  }
+}

@@ -1,0 +1,1 @@
+cd out/look; a=(); f=""; n=0; for s in 1 2 3 4 5 6; do a+=(-i $1s$s.png); f+="[$n]scale=960:540[v$n];"; n=$((n+1)); done; ffmpeg -y -loglevel error "${a[@]}" -filter_complex "$f[v0][v1]hstack[x];[v2][v3]hstack[y];[v4][v5]hstack[z];[x][y][z]vstack=3" ../sheet.png

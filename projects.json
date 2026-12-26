@@ -12,6 +12,16 @@
       "alt": "A slender tower at dusk on an island in the harbour"
     },
     {
+      "slug": "quarter-turn",
+      "name": "Quarter Turn",
+      "kind": "3D product film",
+      "size": "wide",
+      "line": "A 10-second film for a bicycle workshop. One loose spoke, a quarter turn of the key, and the wheel runs true.",
+      "made": "Blender, Python, ffmpeg",
+      "code": "quarter-turn/source",
+      "alt": "A yellow spoke key grips a red nipple on a bicycle rim"
+    },
+    {
       "slug": "felsenhaus",
       "name": "Felsenhaus",
       "kind": "Website and admin panel",

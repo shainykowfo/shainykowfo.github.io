@@ -119,7 +119,7 @@ ${workHtml}
       </div>
     </section>
     <section id="apps" aria-labelledby="apps-title">
-      <div class="apps-intro"><h2 id="apps-title">Desktop apps</h2><p>Free and open source, for Windows and macOS.</p></div>
+      <div class="apps-intro"><h2 id="apps-title">Desktop apps</h2><p>Free and open source, for Windows, most of them for macOS too.</p></div>
       <div class="apps">
 ${appsHtml}
       </div>

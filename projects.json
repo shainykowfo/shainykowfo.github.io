@@ -59,6 +59,7 @@
     { "repo": "agentic-os", "name": "Agentic OS", "line": "Your notes as a universe you can fly through." },
     { "repo": "channelscribe", "name": "ChannelScribe", "line": "Turns YouTube channels and recordings into searchable text." },
     { "repo": "trading-workspace", "name": "Trading Workspace", "line": "A trading journal that counts in R." },
-    { "repo": "maestro", "name": "Maestro", "line": "A studio at the top of the screen where every Claude Code chat has a desk. Windows only." }
+    { "repo": "maestro", "name": "Maestro", "line": "A studio at the top of the screen where every Claude Code chat has a desk. Windows only." },
+    { "repo": "jarvis-welcome", "name": "Jarvis Welcome", "line": "Clap twice, say the line, and your screens welcome you home. Windows only." }
   ]
 }
